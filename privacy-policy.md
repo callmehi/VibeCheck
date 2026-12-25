@@ -1,13 +1,8 @@
----
-layout: default
-title: Privacy Policy - VibeCheck
----
-
 # Privacy Policy
 
 **VibeCheck - Habit Tracker**
 
-_Last updated: February 28, 2026_
+_Last updated: December 25, 2026_
 
 ---
 
@@ -37,10 +32,16 @@ VibeCheck integrates with Apple HealthKit to read the following health data type
 - Weekly Sleep
 - Blood Pressure
 - Weekly Cardio Fitness Points
+- Medication Doses (iOS 26+)
+- Monthly HRV (Heart Rate Variability)
+- Monthly Resting Heart Rate
+- State of Mind (iOS 18+, only when you turn on mood sync)
+
+**Mood sync (optional, off by default):** When you turn on "Sync Mood with Apple Health", VibeCheck saves the moods you log in the app to HealthKit as State of Mind, and reads State of Mind entries from other apps to show them on your mood item. If you delete a mood you logged in VibeCheck, it is also deleted from HealthKit. Turning mood sync off stops all reading and writing of State of Mind and removes imported moods from VibeCheck; moods already saved to HealthKit stay there.
 
 **Important:**
-- HealthKit data is **read-only** — VibeCheck does not write any data to HealthKit.
-- Health data is synced **one-way** from HealthKit to the app for local display and tracking purposes only.
+- Apart from State of Mind with mood sync turned on, VibeCheck does **not** write any data to HealthKit.
+- All other health data is synced **one-way** from HealthKit to the app for local display and tracking purposes only.
 - Health data is **never uploaded** to any server, cloud service, or third party.
 - Health data is **never used** for advertising, marketing, or data mining purposes.
 
